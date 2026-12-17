@@ -11,7 +11,7 @@ function Education() {
       <div className="education-card">
         <span>2025 – Present</span>
         <h3>Digital Development – Full Stack Web</h3>
-        <p>OFPPT · Marrakech</p>
+        <p> CMC . OFPPT · Marrakech</p>
         <p>
           Learning web development, programming,
           databases and application development.
