@@ -16,6 +16,15 @@ const projects = [
     technologies: ["HTML", "CSS"],
     github: "https://github.com/mohamedoubir/aurora",
     demo: "https://aurora-smoky-eight.vercel.app/",
+  },
+  {
+    title: "FACTURATION",
+    category: "Simple Facturation Page",
+    description:
+      "A modern and responsive website built with HTML CSS and JS, featuring an elegant design and a clean user interface.",
+    technologies: ["HTML", "CSS"],
+    github: "https://github.com/mohamedoubir/facturation",
+    demo: "https://facturation-five-ruby.vercel.app/",
   }
 ];
 
