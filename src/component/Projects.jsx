@@ -17,7 +17,7 @@ const projects = [
     technologies: ["HTML", "CSS"],
     github: "https://github.com/mohamedoubir/aurora",
     demo: "https://aurora-smoky-eight.vercel.app/",
-  },
+  }
   
 ];
 
