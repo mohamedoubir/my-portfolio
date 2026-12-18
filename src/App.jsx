@@ -1,12 +1,12 @@
 
-import Navbar from "./Component/Navbar";
-import Hero from "./Component/Hero";
-import About from "./Component/About";
-import Skills from "./Component/Skills";
-import Projects from "./Component/Projects";
-import Education from "./Component/Education";
-import Contact from "./Component/Contact";
-import Footer from "./Component/Footer";
+import Navbar from "./component/Navbar";
+import Hero from "./component/Hero";
+import About from "./component/About";
+import Skills from "./component/Skills";
+import Projects from "./component/Projects";
+import Education from "./component/Education";
+import Contact from "./component/Contact";
+import Footer from "./component/Footer";
 import "./App.css";
 
 function App() {
