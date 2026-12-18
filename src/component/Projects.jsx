@@ -9,6 +9,15 @@ const projects = [
     github: "https://github.com/mohamedoubir/gestion-association-culturelle-tanger",
     demo: "https://association-tanger.freepage.cc",
   },
+  {
+    title: "AURORA",
+    category: "Simple Registration Page",
+    description:
+      "A modern and responsive website built with HTML and CSS, featuring an elegant design and a clean user interface.",
+    technologies: ["HTML", "CSS"],
+    github: "https://github.com/mohamedoubir/aurora",
+    demo: "https://aurora-smoky-eight.vercel.app/",
+  },
   
 ];
 
