@@ -17,10 +17,6 @@ const projects = [
     github: "https://github.com/mohamedoubir/aurora",
     demo: "https://aurora-smoky-eight.vercel.app/",
   }
-<<<<<<< HEAD
-=======
-  
->>>>>>> e4d93972028f605c1e60dd842b74b5ac718507b0
 ];
 
 function Projects() {
