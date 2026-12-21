@@ -18,13 +18,13 @@ const projects = [
     demo: "https://aurora-smoky-eight.vercel.app/",
   },
   {
-    title: "FACTURATION",
-    category: "Simple Facturation Page",
+    title: "VOYAGE PREMUM",
+    category: "Simple voyage  site ",
     description:
-      "A modern and responsive website built with HTML CSS and JS, featuring an elegant design and a clean user interface.",
+      "A modern and responsive website built with HTML AND CSS, featuring an elegant design and a clean user interface.",
     technologies: ["HTML", "CSS"],
-    github: "https://github.com/mohamedoubir/facturation",
-    demo: "https://facturation-five-ruby.vercel.app/",
+    github: "https://github.com/mohamedoubir/voyage",
+    demo: "https://voyage-ob.vercel.app/",
   }
 ];
 
