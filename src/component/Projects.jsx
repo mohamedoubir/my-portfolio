@@ -26,6 +26,15 @@ const projects = [
     github: "https://github.com/mohamedoubir/voyage",
     demo: "https://voyage-ob.vercel.app/",
   }
+  {
+    title: "FACTURATION",
+    category: "Simple FACTURATION page ",
+    description:
+      "A modern and responsive website built with HTML,CSS and JS, featuring an elegant design and a clean user interface.",
+    technologies: ["HTML", "CSS", "JS"],
+    github: "https://github.com/mohamedoubir/facturation",
+    demo: "https://facturation-o.vercel.app/",
+  }
 ];
 
 function Projects() {
