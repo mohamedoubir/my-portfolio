@@ -25,7 +25,7 @@ const projects = [
     technologies: ["HTML", "CSS"],
     github: "https://github.com/mohamedoubir/voyage",
     demo: "https://voyage-ob.vercel.app/",
-  }
+  },
   {
     title: "FACTURATION",
     category: "Simple FACTURATION page ",
