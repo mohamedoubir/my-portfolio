@@ -34,6 +34,15 @@ const projects = [
     technologies: ["HTML", "CSS", "JS"],
     github: "https://github.com/mohamedoubir/facturation",
     demo: "https://facturation-o.vercel.app/",
+  },
+  {
+    title: "TRAJETS",
+    category: "Simple TRAVEL page ",
+    description:
+      "A modern and responsive website built with HTML,CSS and JS, featuring an elegant design and a clean user interface.",
+    technologies: ["HTML", "CSS", "JS"],
+    github: "https://github.com/mohamedoubir/trajet",
+    demo: "https://trajet-o.vercel.app/",
   }
 ];
 
