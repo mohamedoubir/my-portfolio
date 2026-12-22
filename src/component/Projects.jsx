@@ -15,7 +15,7 @@ const projects = [
       "A modern and responsive website built with HTML and CSS, featuring an elegant design and a clean user interface.",
     technologies: ["HTML", "CSS"],
     github: "https://github.com/mohamedoubir/aurora",
-    demo: "https://aurora-smoky-eight.vercel.app/",
+    demo: "https://aurora-o.vercel.app/",
   },
   {
     title: "VOYAGE PREMUM",
