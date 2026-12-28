@@ -12,15 +12,28 @@ function Contact() {
         I'm currently looking for an internship
         opportunity in Web Development.
       </p>
-
-      <a
-        href="https://www.linkedin.com/in/mohamedoubir10/"
-        target="_blank"
-        rel="noreferrer"
-        className="gold-btn"
-      >
-        Contact Me on LinkedIn
-      </a>
+      <div className="contact-links">
+        <a
+          href="https://www.linkedin.com/in/mohamedoubir10/"
+          target="_blank"
+          rel="noreferrer"
+          className="gold-btn"
+        >
+          Contact Me on LinkedIn
+        </a>
+        <a href="mailto:mohamedoubir10@gmail.com"
+          target="_blank"
+          rel="noreferrer"
+          className="gold-btn">
+          Contact Me on Email
+        </a>
+        <a href="tel:+212611866034"
+          target="_blank"
+          rel="noreferrer"
+          className="gold-btn">
+          Contact Me on WhatsApp
+        </a>
+      </div>
     </section>
   );
 }
